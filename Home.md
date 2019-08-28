@@ -10,7 +10,13 @@ Welcome to the VeryStream-Client wiki!
 * upload/download progress tracking
 * generate video thumbnail
 * parse video metadata
- 
+* send videos from VeryStream account to 44+ cloud provider 
+
+`Download:`
+[https://github.com/loudKode/VeryStream-Client/releases](https://github.com/loudKode/VeryStream-Client/releases)<br>
+`Help:`
+[https://github.com/loudKode/VeryStream-Client/wiki](https://github.com/loudKode/VeryStream-Client/wiki)<br>
+
 
 ![https://i.postimg.cc/0NTf0F8H/ure-Wiz591.png](https://i.postimg.cc/0NTf0F8H/ure-Wiz591.png)
 
